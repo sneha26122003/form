@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    .header {
+      text-align: center;
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    }
+    .form-container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      width: 420px;
+      max-width: 100%;
+      animation: fadeIn 1s ease-in-out;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #2575fc;
+      font-size: 22px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #444;
+      font-size: 14px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+    input:focus, select:focus {
+      border-color: #6a11cb;
+      outline: none;
+      box-shadow: 0 0 6px rgba(106,17,203,0.3);
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      transform: scale(1.03);
+    }
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      color: #fff;
+      font-size: 13px;
+      padding: 10px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* 📱 Responsive Styles */
+    @media (max-width: 600px) {
+      .header {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+      .form-container {
+        width: 100%;
+        padding: 15px;
+      }
+      h2 {
+        font-size: 18px;
+      }
+      label {
+        font-size: 13px;
+      }
+      input, select, button {
+        font-size: 13px;
+        padding: 8px;
+      }
+      footer {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- ✅ Header -->
+  <div class="header">
+    Coracle Centre Of Learning
+  </div>
+  <marquee direction="right" style="background-color: dimgray; line-height: 60px;font-size:50px;font-style:italic;color:white;">"करुणावतारम "ज्ञानाय,दानाय च रक्षणाय"</marquee>
+
+  <fieldset style="background-color: moccasin;height:50px;">
+    
+    
+     <select style="color:darkred; background-color: khaki;">
+      <option style="color:blue;">--Course</option>
+      <br>
+      <br>
+      <option style="color: red;text-align:center;">ADCA-V (Advance Diploma In Computer Application-Vocational)</option>
+       <br>
+       <br>
+       <option style="color: green;">DCA-V (Diploma In Computer Application-Vocational)</option>
+       <br>
+       <br>
+       <option style="color: skyblue;">BCC-V (Basic Computer Course - Vocational)</option>
+       <br>
+       <br>
+       <option style="color: darkred">TAC-V (Tally Accounts Course - Vocational)</option>
+       <br>
+       <br>
+
+       <br>
+       <br>
+     </select>
+
+  </fieldset>
+  <!-- ✅ Form -->
+  <div class="form-container">
+    <h2>Application Form</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="contact">Contact Number:</label>
+      <input type="tel" id="contact" name="contact" maxlength="10" pattern="[0-9]{10}" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="school">School Name:</label>
+      <input type="text" id="school" name="school" required>
+
+      <label for="class">Class:</label>
+      <select id="class" name="class" required>
+        <option value="">--Select--</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        <option>12</option>
+      </select>
+
+      <label for="father">Father's Name:</label>
+      <input type="text" id="father" name="father" required>
+
+      <label for="mother">Mother's Name:</label>
+      <input type="text" id="mother" name="mother" required>
+
+      <label for="aadhaar">Aadhaar Number:</label>
+      <input type="text" id="aadhaar" name="aadhaar"maxlength="12" pattern="[0-9]{12}">
+
+      <label for="image">Upload Image:</label>
+      <input type="file" id="image" name="image" accept="image/*">
+
+      <label for="marksheet">Upload Marksheet:</label>
+      <input type="file" id="marksheet" name="marksheet" accept=".pdf,image/*">
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <!-- ✅ Footer -->
+  <footer>
+    Registrations are always available contact us for registration.
+    © All Rights Reserved By: Coracle Infotech India Pvt. Ltd. DIPP 11548
+  </footer>
+
+</body>
+</html>
